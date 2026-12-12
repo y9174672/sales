@@ -2,6 +2,7 @@
   // Cloudflare Workers の静的サイト設定（ビルド不要。リポジトリ直下のファイルをそのまま配信）
   "name": "sales",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
   "assets": {
     "directory": "./"
   }
