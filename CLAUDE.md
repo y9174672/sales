@@ -8,7 +8,7 @@
 ## 1. いまの状態（2026-12-12 時点）
 
 - デザインと中身はほぼ完成しています。**公開前の残作業は「4. 残タスク」だけ**です。
-- 公開先は **GitHub Pages** を予定しています（未設定）。
+- 公開先は **Cloudflare Workers（静的アセット配信）** です。`main` に push すると Cloudflare が自動で再公開します。設定は `wrangler.jsonc`、配信から外すファイルは `.assetsignore` にあります。
 - 元のデザインは Claude のデザインキャンバスで作り、そこから単体の HTML に書き出したものが `index.html` です。**今後の本番の正本は `index.html`** として扱ってください。
 - 同じファイル一式は Google Drive の「sales」フォルダにもあります（https://drive.google.com/drive/folders/16jrYsgeAbN3ku-lRJQv7jo4VdnJdgJX4 ）。
 
@@ -18,7 +18,9 @@
 index.html    LP本体。HTML・CSS・JS をすべてこの1ファイルに含む（ビルド不要）
 ogp.png       SNS共有用の画像（1200×630）
 favicon.svg   タブアイコン（黒地に黄色のスラッシュ）
-CLAUDE.md     このファイル
+CLAUDE.md     このファイル（配信しない）
+wrangler.jsonc  Cloudflare の設定（配信しない）
+.assetsignore   配信から外すファイルの一覧
 ```
 
 - フレームワーク、ビルドツール、npm 依存は**ありません**。外部読み込みは Google Fonts だけです。
