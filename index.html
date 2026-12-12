@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales/Phase｜営業フェーズ診断・営業メンタリング</title>
+<meta name="description" content="一人目の営業・BizDev、エンジニア出身の起業家のための営業メンタリング。10問・3分の無料診断で、事業のフェーズに合った「今やるべき営業」がわかります。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sales/Phase｜10問でわかる、あなたの営業フェーズ">
+<meta property="og:description" content="作れるのに、売れない。原因は「営業力」ではなく、フェーズの見誤りかもしれない。無料・3分の営業フェーズ診断。">
+<meta property="og:image" content="https://y9174672.github.io/sales/ogp.png">
+<meta property="og:url" content="https://y9174672.github.io/sales/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Instrument+Serif:ital@0;1&amp;family=Space+Mono:wght@400;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0A}
+a{color:#FFE600}a:hover{color:#FFFFFF}
+.d{font-family:'Anton',sans-serif;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}
+.s{font-family:'Instrument Serif',serif;font-style:italic;text-transform:none;letter-spacing:0}
+.m{font-family:'Space Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.out{color:transparent;-webkit-text-stroke:1.5px #FFE600}
+.btn-y{background:#FFE600;color:#0A0A0A;text-decoration:none;transition:background .2s}
+.btn-y:hover{background:#FFFFFF;color:#0A0A0A}
+.lnk{color:#FFFFFF;text-decoration:none;border-bottom:1px solid #3A3A3A;padding-bottom:4px}
+.lnk:hover{color:#FFE600;border-color:#FFE600}
+.track{display:flex;width:max-content;animation:mq 38s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:760px){.badge{display:none!important}}
+html{scroll-behavior:smooth}
+.opt{flex:1 1 160px;min-height:52px;padding:10px 20px;border-radius:999px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;transition:all .15s;border:1px solid #3A3A3A;background:transparent;color:#F2F2F2}
+.opt:hover{border-color:#FFE600}
+.opt[aria-pressed="true"]{border-color:#FFE600;background:#FFE600;color:#0A0A0A}
+#result:not([hidden]){display:flex}
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+#diagnosis,#result{scroll-margin-top:96px}
+@media(max-width:560px){.hdr{padding:12px 16px!important}.hdr .d{font-size:22px!important}.hdr .btn-y{padding:10px 14px!important;font-size:12px!important;white-space:nowrap}#result{padding:32px 20px!important}.acts{padding:20px!important}.qcard{padding:22px 18px!important}section>div{padding-left:18px!important;padding-right:18px!important}}
+</style>
+</head>
+<body>
+<div style="font-family:'Zen Kaku Gothic New',sans-serif;color:#F2F2F2;background:#0A0A0A;min-height:100vh">
+
+<!-- NAV -->
+<header style="position:sticky;top:0;z-index:10;background:#0A0A0A;border-bottom:1px solid #262626">
+<div class="hdr" style="max-width:1360px;margin:0 auto;padding:14px 32px;display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:16px">
+<div class="d" style="font-size:26px;color:#F2F2F2">Sales<span style="color:#FFE600">/</span>Phase</div>
+<a href="https://coconala.com/" data-coconala target="_blank" rel="noopener" class="btn-y" style="padding:12px 22px;border-radius:999px;font-size:14px;font-weight:900">ココナラで相談する ↗</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" style="position:relative;overflow:hidden">
+<div style="max-width:1360px;margin:0 auto;padding:40px 32px 72px;display:flex;flex-direction:column;gap:40px">
+<div class="m" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:11px;color:#8C8C8C;border-bottom:1px solid #262626;padding-bottom:16px">
+<span>Sales mentoring for startups</span><span>Tokyo ／ Online</span><span>Vol.01 — 2026</span>
+</div>
+<div style="position:relative">
+<h1 class="d" style="margin:0;font-size:clamp(72px,13.5vw,212px)">Find <span class="s" style="color:#FFE600;font-size:.9em">your</span><br>sales <span class="out">phase.</span></h1>
+<div aria-hidden="true" class="badge" style="position:absolute;right:2%;top:4%;width:168px;height:168px;border-radius:999px;background:#FFE600;color:#0A0A0A;display:flex;align-items:center;justify-content:center">
+<div class="d" style="font-size:44px;text-align:center;line-height:.9">10Q<br><span class="m" style="font-size:11px;font-weight:700">3min / free</span></div>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:32px 64px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 520px;max-width:640px;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:clamp(22px,2.4vw,30px);font-weight:900;line-height:1.55">作れるのに、売れない。<br>原因は「営業力」ではなく、<br><span style="box-shadow:inset 0 -.42em 0 #FFE600;color:#FFFFFF">フェーズの見誤り</span>かもしれない。</p>
+<p style="margin:0;font-size:15px;line-height:2;color:#A8A8A8">一人目の営業・BizDev、エンジニア出身の起業家のための営業メンタリング。法人営業10年の実務をもとに、事業のフェーズに合わせて「今あなたがやるべき営業」を明らかにします。</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+<a href="#diagnosis" class="btn-y" style="display:inline-flex;align-items:center;gap:14px;min-height:64px;padding:0 34px;border-radius:999px;font-size:17px;font-weight:900">10問で診断する <span class="m" style="font-size:12px">→</span></a>
+<a href="https://coconala.com/" data-coconala target="_blank" rel="noopener" class="lnk" style="font-size:15px;font-weight:700">ココナラでサービスを見る ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MARQUEE -->
+<div aria-hidden="true" style="background:#FFE600;color:#0A0A0A;overflow:hidden;border-top:1px solid #FFE600;padding:14px 0">
+<div class="track d" style="font-size:30px;gap:36px;white-space:nowrap">
+<span>CPF</span><span class="s">→</span><span>PSF</span><span class="s">→</span><span>PMF</span><span class="s">→</span><span>Scale</span><span class="s">／</span><span>Know your phase, then sell</span><span class="s">／</span>
+<span>CPF</span><span class="s">→</span><span>PSF</span><span class="s">→</span><span>PMF</span><span class="s">→</span><span>Scale</span><span class="s">／</span><span>Know your phase, then sell</span><span class="s">／</span>
+</div>
+</div>
+
+<!-- WHO -->
+<section style="border-bottom:1px solid #262626">
+<div style="max-width:1360px;margin:0 auto;padding:112px 32px;display:flex;flex-wrap:wrap;gap:40px 64px">
+<div style="flex:1 1 240px;display:flex;flex-direction:column;gap:14px">
+<div class="m" style="font-size:12px;color:#FFE600">[ 00 — For ]</div>
+<h2 style="margin:0;font-size:clamp(28px,3vw,40px);font-weight:900;line-height:1.4">「最初の一人」<br>のために。</h2>
+</div>
+<div style="flex:999 1 640px;min-width:0;display:flex;flex-wrap:wrap;border-top:1px solid #262626">
+<div style="flex:1 1 320px;padding:36px 32px 36px 0;border-right:1px solid #262626;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:baseline;gap:16px"><span class="d out" style="font-size:96px">A</span><span class="m" style="font-size:12px;color:#8C8C8C">Type A</span></div>
+<h3 style="margin:0;font-size:24px;font-weight:900;line-height:1.5">スタートアップの<br>一人目営業・BizDev</h3>
+<div style="display:flex;flex-direction:column;font-size:15px;line-height:1.8;color:#BDBDBD">
+<div style="padding:10px 0;border-top:1px solid #1E1E1E">営業の仕組みも、教えてくれる上司もいない</div>
+<div style="padding:10px 0;border-top:1px solid #1E1E1E">前職のやり方が通用せず、何から手をつけるべきか迷う</div>
+<div style="padding:10px 0;border-top:1px solid #1E1E1E">経営陣に「なぜ売れないか」を説明しきれない</div>
+</div>
+</div>
+<div style="flex:1 1 320px;padding:36px 0 36px 32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:baseline;gap:16px"><span class="d out" style="font-size:96px">B</span><span class="m" style="font-size:12px;color:#8C8C8C">Type B</span></div>
+<h3 style="margin:0;font-size:24px;font-weight:900;line-height:1.5">エンジニア出身の<br>起業家・個人開発者</h3>
+<div style="display:flex;flex-direction:column;font-size:15px;line-height:1.8;color:#BDBDBD">
+<div style="padding:10px 0;border-top:1px solid #1E1E1E">プロダクトは作れたが、顧客の見つけ方がわからない</div>
+<div style="padding:10px 0;border-top:1px solid #1E1E1E">ヒアリングや商談が苦手で、つい機能説明をしてしまう</div>
+<div style="padding:10px 0;border-top:1px solid #1E1E1E">営業の“根性論”ではなく、ロジックで理解したい</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FRAMEWORK -->
+<section id="framework" style="border-bottom:1px solid #262626">
+<div style="max-width:1360px;margin:0 auto;padding:112px 32px;display:flex;flex-direction:column;gap:64px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end">
+<div style="flex:1 1 240px" class="m"><span style="font-size:12px;color:#FFE600">[ 01 — Framework ]</span></div>
+<div style="flex:999 1 640px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-size:clamp(30px,3.6vw,52px);font-weight:900;line-height:1.35">事業のフェーズが違えば、<br>やるべき営業は<span class="s" style="color:#FFE600;font-size:1.15em">まったく</span>違う。</h2>
+<p style="margin:0;max-width:640px;font-size:15px;line-height:2;color:#A8A8A8">CPF → PSF → PMF → SCALE。事業の検証段階ごとに、営業の役割は「聞く」から「仕組み化」へ変わります。今の段階を見誤ると、どれだけ頑張っても成果は出ません。</p>
+</div>
+</div>
+<div style="position:relative">
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,#FFE600 0%,#FFE600 25%,#333333 25%)"></div>
+<div style="display:flex;flex-wrap:wrap">
+<div style="flex:1 1 260px;padding:28px 28px 8px 0;display:flex;flex-direction:column;gap:12px">
+<div class="m" style="font-size:12px;color:#FFE600">Phase 01</div>
+<div class="d" style="font-size:88px">CPF</div>
+<div style="font-size:19px;font-weight:900">顧客課題の検証</div>
+<p style="margin:0;font-size:14px;line-height:1.9;color:#BDBDBD">売らずに聞く。誰のどんな課題かを特定する。</p>
+<p class="m" style="margin:0;font-size:11px;line-height:1.8;color:#7A7A7A">× 課題が曖昧なまま売り込む</p>
+</div>
+<div style="flex:1 1 260px;padding:28px 28px 8px 0;display:flex;flex-direction:column;gap:12px">
+<div class="m" style="font-size:12px;color:#8C8C8C">Phase 02</div>
+<div class="d" style="font-size:88px">PSF</div>
+<div style="font-size:19px;font-weight:900">解決策の検証</div>
+<p style="margin:0;font-size:14px;line-height:1.9;color:#BDBDBD">価値を顧客の言葉に翻訳し、次の一歩に進めるか試す。</p>
+<p class="m" style="margin:0;font-size:11px;line-height:1.8;color:#7A7A7A">× 機能説明だけで終わるデモ</p>
+</div>
+<div style="flex:1 1 260px;padding:28px 28px 8px 0;display:flex;flex-direction:column;gap:12px">
+<div class="m" style="font-size:12px;color:#8C8C8C">Phase 03</div>
+<div class="d" style="font-size:88px">PMF</div>
+<div style="font-size:19px;font-weight:900">再現性の検証</div>
+<p style="margin:0;font-size:14px;line-height:1.9;color:#BDBDBD">勝ちパターンを抽出し、商談プロセスを型にする。</p>
+<p class="m" style="margin:0;font-size:11px;line-height:1.8;color:#7A7A7A">× 属人的な受注に頼り続ける</p>
+</div>
+<div style="flex:1 1 260px;padding:28px 0 8px 0;display:flex;flex-direction:column;gap:12px">
+<div class="m" style="font-size:12px;color:#8C8C8C">Phase 04</div>
+<div class="d" style="font-size:88px">Scale</div>
+<div style="font-size:19px;font-weight:900">仕組み化</div>
+<p style="margin:0;font-size:14px;line-height:1.9;color:#BDBDBD">自分以外でも売れる組織とKPIをつくる。</p>
+<p class="m" style="margin:0;font-size:11px;line-height:1.8;color:#7A7A7A">× 型がないまま人を増やす</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- DIAGNOSIS -->
+<section id="diagnosis" style="border-bottom:1px solid #262626;background:#0F0F0F">
+<div style="max-width:1040px;margin:0 auto;padding:112px 32px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 480px;display:flex;flex-direction:column;gap:18px">
+<div class="m" style="font-size:12px;color:#FFE600">[ 02 — Diagnosis ]</div>
+<h2 style="margin:0;font-size:clamp(30px,3.4vw,46px);font-weight:900;line-height:1.35">10問で、あなたの営業フェーズを診断。</h2>
+<p style="margin:0;font-size:15px;line-height:2;color:#A8A8A8">直感で選んでください。すべて答えると、結果と「今やるべき3つのこと」が表示されます。</p>
+</div>
+<div style="flex:0 0 200px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:baseline;justify-content:flex-end;gap:8px"><span id="count" class="d" style="font-size:72px;color:#FFE600">0</span><span class="d" style="font-size:30px;color:#5C5C5C">/ 10</span></div>
+<div style="height:3px;background:#2A2A2A"><div id="bar" style="height:100%;background:#FFE600;transition:width .3s;width:0%"></div></div>
+</div>
+</div>
+<div id="qlist" style="display:flex;flex-direction:column;gap:12px"></div>
+<div id="remain" style="border:1px dashed #3A3A3A;padding:24px;text-align:center;font-size:15px;font-weight:700;color:#A8A8A8">残り <span id="remainN">10</span> 問に答えると、ここに診断結果が表示されます。</div>
+<div id="result" hidden style="background:#FFE600;color:#0A0A0A;padding:48px 44px;flex-direction:column;gap:28px">
+<div class="m" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;font-weight:700"><span>Your result</span><span id="rName"></span></div>
+<div id="rCode" class="d" style="font-size:clamp(48px,7vw,104px)"></div>
+<h3 id="rHead" style="margin:0;font-size:clamp(22px,2.4vw,30px);font-weight:900;line-height:1.5"></h3>
+<p id="rBody" style="margin:0;font-size:15px;line-height:2;max-width:640px"></p>
+<div id="rGroups" style="display:flex;flex-direction:column;gap:12px;border-top:1px solid rgba(10,10,10,.25);padding-top:20px"></div>
+<div class="acts" style="background:#0A0A0A;color:#F2F2F2;padding:32px;display:flex;flex-direction:column">
+<div class="m" style="font-size:12px;color:#FFE600;padding-bottom:12px">Next 3 actions ／ 今やるべき3つのこと</div>
+<div id="rActions"></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<a href="https://coconala.com/" data-coconala target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:60px;padding:0 32px;border-radius:999px;background:#0A0A0A;color:#FFE600;text-decoration:none;font-size:16px;font-weight:900">この結果をココナラで相談する ↗</a>
+<button type="button" id="retry" class="m" style="min-height:48px;padding:0 20px;border-radius:999px;background:transparent;border:1px solid #0A0A0A;color:#0A0A0A;font-size:12px;font-weight:700;cursor:pointer">Retry</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PROGRAM -->
+<section id="program" style="border-bottom:1px solid #262626">
+<div style="max-width:1360px;margin:0 auto;padding:112px 32px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end">
+<div style="flex:1 1 240px" class="m"><span style="font-size:12px;color:#FFE600">[ 03 — Menu ]</span></div>
+<h2 style="flex:999 1 640px;margin:0;font-size:clamp(30px,3.6vw,52px);font-weight:900;line-height:1.35">ご依頼は、<span class="s" style="color:#FFE600;font-size:1.15em">ココナラ</span>から。</h2>
+</div>
+<div style="display:flex;flex-direction:column;border-top:1px solid #262626">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px;padding:36px 0;border-bottom:1px solid #262626">
+<div class="m" style="flex:0 0 96px;font-size:12px;color:#8C8C8C">Step 01</div>
+<div style="flex:1 1 260px;font-size:24px;font-weight:900">購入前の無料相談</div>
+<div style="flex:2 1 340px;font-size:14px;line-height:1.9;color:#BDBDBD">ココナラの「見積り・カスタマイズ相談」から、診断結果や今の悩みをお送りください。どのメニューが合うかをお返事します。</div>
+<div class="d" style="flex:0 0 220px;font-size:44px;text-align:right">¥0<span class="m" style="font-size:12px;color:#8C8C8C"> / message</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px;padding:36px 0;border-bottom:1px solid #262626">
+<div class="m" style="flex:0 0 96px;font-size:12px;color:#8C8C8C">Step 02</div>
+<div style="flex:1 1 260px;font-size:24px;font-weight:900">スポット相談</div>
+<div style="flex:2 1 340px;font-size:14px;line-height:1.9;color:#BDBDBD">ヒアリング設計、商談資料、提案の流れをレビュー。目の前の商談を一緒に組み立てます。</div>
+<div class="d" style="flex:0 0 220px;font-size:32px;text-align:right">[ココナラ価格]<span class="m" style="font-size:12px;color:#8C8C8C"> / 60min</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:16px 40px;padding:40px 32px;background:#FFE600;color:#0A0A0A">
+<div class="m" style="flex:0 0 64px;font-size:12px;font-weight:700">Step 03</div>
+<div style="flex:1 1 260px;display:flex;flex-direction:column;gap:8px"><div class="m" style="font-size:11px;font-weight:700">Recommended</div><div style="font-size:24px;font-weight:900;line-height:1.4">12週間<br>伴走メンタリング</div></div>
+<div style="flex:2 1 340px;display:flex;flex-direction:column;gap:12px">
+<div style="font-size:14px;line-height:1.9">隔週60分×6回＋チャット相談。あなたの会社の「営業の型」を一緒につくります。</div>
+<div class="m" style="display:flex;flex-wrap:wrap;gap:6px;font-size:11px;font-weight:700">
+<span style="border:1px solid #0A0A0A;border-radius:999px;padding:5px 10px">ICP定義書</span>
+<span style="border:1px solid #0A0A0A;border-radius:999px;padding:5px 10px">ヒアリング・スクリプト</span>
+<span style="border:1px solid #0A0A0A;border-radius:999px;padding:5px 10px">商談プロセス</span>
+<span style="border:1px solid #0A0A0A;border-radius:999px;padding:5px 10px">KPIシート</span>
+</div>
+<div style="font-size:12px;font-weight:700">お支払い・やり取りはすべてココナラ上で完結します</div>
+</div>
+<div class="d" style="flex:0 0 220px;font-size:32px;text-align:right">[ココナラ価格]<span class="m" style="font-size:12px"> / 12weeks</span></div>
+</div>
+</div>
+<div><a href="https://coconala.com/" data-coconala target="_blank" rel="noopener" class="btn-y" style="display:inline-flex;align-items:center;gap:14px;min-height:64px;padding:0 36px;border-radius:999px;font-size:17px;font-weight:900">ココナラでメニューを見る <span class="m" style="font-size:12px">↗</span></a></div>
+</div>
+</section>
+
+<!-- COACH -->
+<section id="coach" style="border-bottom:1px solid #262626;overflow:hidden">
+<div style="max-width:1360px;margin:0 auto;padding:112px 32px;display:flex;flex-wrap:wrap;gap:56px 72px;align-items:flex-start">
+<div style="flex:1 1 340px;max-width:460px;display:flex;flex-direction:column;gap:20px">
+<div class="m" style="font-size:12px;color:#FFE600">[ 04 — Coach ]</div>
+
+</div>
+<div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="m" style="font-size:12px;color:#8C8C8C">Sales mentor ／ BizDev advisor</div>
+<h2 class="d" style="margin:0;font-size:clamp(64px,8vw,128px)">Yohei</h2>
+</div>
+<p style="margin:0;font-size:clamp(20px,2vw,26px);font-weight:900;line-height:1.7">大企業の営業で10年磨いた「売る技術」を、<br>事業のフェーズに合わせて使える形に。<br><span style="box-shadow:inset 0 -.42em 0 #FFE600">最初の一人で戦うあなたに。</span></p>
+<div style="display:flex;flex-direction:column;border-top:1px solid #262626">
+<div style="display:flex;flex-wrap:wrap;gap:8px 32px;padding:20px 0;border-bottom:1px solid #262626"><div class="m" style="font-size:12px;color:#FFE600;min-width:110px;padding-top:4px">Career</div><div style="flex:1 1 320px;font-size:15px;line-height:1.9">大手SIerで約10年、法人営業に従事。新規開拓から既存顧客の深耕まで担当。</div></div>
+
+<div style="display:flex;flex-wrap:wrap;gap:8px 32px;padding:20px 0;border-bottom:1px solid #262626"><div class="m" style="font-size:12px;color:#FFE600;min-width:110px;padding-top:4px">Side work</div><div style="flex:1 1 320px;font-size:15px;line-height:1.9">副業として営業代行・営業支援に従事。</div></div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="border-bottom:1px solid #262626">
+<div style="max-width:1360px;margin:0 auto;padding:112px 32px;display:flex;flex-wrap:wrap;gap:40px 64px">
+<div style="flex:1 1 240px;display:flex;flex-direction:column;gap:14px">
+<div class="m" style="font-size:12px;color:#FFE600">[ 05 — FAQ ]</div>
+<h2 style="margin:0;font-size:clamp(28px,3vw,40px);font-weight:900;line-height:1.4">よくある質問</h2>
+</div>
+<div style="flex:999 1 640px;min-width:0;display:flex;flex-direction:column;border-top:1px solid #262626">
+<div style="display:flex;gap:24px;padding:28px 0;border-bottom:1px solid #262626"><span class="m" style="font-size:12px;color:#FFE600;min-width:28px;padding-top:4px">01</span><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:17px;font-weight:900">営業経験がまったくなくても大丈夫ですか？</div><div style="font-size:14px;line-height:2;color:#A8A8A8">はい。エンジニア出身の方など、営業未経験の方を想定しています。精神論ではなく、フェーズごとの「やること」に分解してお伝えします。</div></div></div>
+<div style="display:flex;gap:24px;padding:28px 0;border-bottom:1px solid #262626"><span class="m" style="font-size:12px;color:#FFE600;min-width:28px;padding-top:4px">02</span><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:17px;font-weight:900">どんな業界・商材に対応していますか？</div><div style="font-size:14px;line-height:2;color:#A8A8A8">BtoBのSaaS・ITサービスが中心です。それ以外の商材もご相談ください。</div></div></div>
+<div style="display:flex;gap:24px;padding:28px 0;border-bottom:1px solid #262626"><span class="m" style="font-size:12px;color:#FFE600;min-width:28px;padding-top:4px">03</span><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:17px;font-weight:900">支払いはどうすればいいですか？</div><div style="font-size:14px;line-height:2;color:#A8A8A8">ご依頼・お支払いはココナラ上で行います。個人情報や決済情報を直接やり取りすることはありません。</div></div></div>
+<div style="display:flex;gap:24px;padding:28px 0;border-bottom:1px solid #262626"><span class="m" style="font-size:12px;color:#FFE600;min-width:28px;padding-top:4px">04</span><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:17px;font-weight:900">セッションの時間帯は？</div><div style="font-size:14px;line-height:2;color:#A8A8A8">オンライン（Zoom／Google Meet）で、平日夜・土日を中心に対応しています。</div></div></div>
+<div style="display:flex;gap:24px;padding:28px 0;border-bottom:1px solid #262626"><span class="m" style="font-size:12px;color:#FFE600;min-width:28px;padding-top:4px">05</span><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:17px;font-weight:900">購入前に相談できますか？</div><div style="font-size:14px;line-height:2;color:#A8A8A8">はい。ココナラの「見積り・カスタマイズ相談」から、購入前に内容をご相談いただけます。無理な勧誘はしません。</div></div></div>
+</div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="background:#FFE600;color:#0A0A0A;overflow:hidden">
+<div style="max-width:1360px;margin:0 auto;padding:112px 32px 96px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 640px;display:flex;flex-direction:column;gap:24px">
+<div class="m" style="font-size:12px;font-weight:700">[ Last call ]</div>
+<h2 class="d" style="margin:0;font-size:clamp(64px,10vw,168px)">Know your<br>phase. <span class="s" style="font-size:.85em">Then sell.</span></h2>
+<p style="margin:0;font-size:clamp(17px,1.8vw,21px);font-weight:900">まず、自分のフェーズを知るところから。</p>
+</div>
+<a href="https://coconala.com/" data-coconala target="_blank" rel="noopener" style="flex:0 0 auto;width:200px;height:200px;border-radius:999px;background:#0A0A0A;color:#FFE600;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center"><span class="d" style="font-size:40px">Order ↗</span><span style="font-size:13px;font-weight:700;color:#F2F2F2">ココナラで<br>相談する</span></a>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#0A0A0A">
+<div style="max-width:1360px;margin:0 auto;padding:48px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+<div class="d" style="font-size:64px;color:#1F1F1F">Sales<span style="color:#FFE600">/</span>Phase</div>
+<div class="m" style="display:flex;flex-wrap:wrap;gap:24px;font-size:11px">
+<span style="color:#8C8C8C">ご依頼・お支払いはココナラにて承ります</span>
+<a href="https://coconala.com/" data-coconala target="_blank" rel="noopener" style="color:#BDBDBD">Coconala ↗</a>
+<span style="color:#5C5C5C">© 2026 Sales/Phase</span>
+</div>
+</div>
+</footer>
+
+</div>
+
+<script>
+// ===== 設定：ここに自分のココナラ出品ページのURLを入れてください =====
+const COCONALA_URL = 'https://coconala.com/';
+// =====================================================================
+document.querySelectorAll('[data-coconala]').forEach(a => { a.href = COCONALA_URL; });
+
+const L3 = ['できていない', 'なんとなく', 'はっきりできる'];
+const Q = [
+  { g: 0, tag: 'CPF ／ 顧客課題', text: 'ターゲット顧客（業種・規模・役職）を一文で言えますか？', options: L3 },
+  { g: 0, tag: 'CPF ／ 顧客課題', text: '直近1か月で、見込み顧客に課題ヒアリングを何件しましたか？', options: ['0〜4件', '5〜14件', '15件以上'] },
+  { g: 0, tag: 'CPF ／ 顧客課題', text: '顧客が「今どうやってその課題を解決しているか」を説明できますか？', options: L3 },
+  { g: 1, tag: 'PSF ／ 解決策', text: 'プロダクトの価値を、機能ではなく「顧客の言葉」で説明できますか？', options: L3 },
+  { g: 1, tag: 'PSF ／ 解決策', text: 'デモ・提案のあと、トライアルや次回商談に進む割合は？', options: ['把握していない', '3割未満', '3割以上'] },
+  { g: 1, tag: 'PSF ／ 解決策', text: '失注理由を記録し、定期的に振り返っていますか？', options: ['していない', 'たまに', '毎回・定期的に'] },
+  { g: 2, tag: 'PMF ／ 再現性', text: '受注できた顧客に共通するパターンを説明できますか？', options: L3 },
+  { g: 2, tag: 'PMF ／ 再現性', text: '初回接点〜クロージングまでの商談の進め方が「型」になっていますか？', options: ['なっていない', '一部だけ', 'なっている'] },
+  { g: 2, tag: 'PMF ／ 再現性', text: '継続率・解約理由を把握していますか？', options: ['把握していない', 'ざっくり', '数字で把握している'] },
+  { g: 3, tag: 'Scale ／ 仕組み化', text: 'あなた以外の人が、同じやり方で受注できますか？', options: ['できない', 'たぶん', 'できる'] }
+];
+const R = [
+  { code: 'Phase 01 — CPF', name: '顧客課題の検証フェーズ', headline: 'まだ「売る」より「聞く」フェーズです。', body: '営業トークを磨く前に、誰のどんな課題を解くのかを固める段階です。ここで売り込むと、失注理由すら手に入りません。', actions: ['理想の顧客像（業種・規模・役職）を一文で定義する', '2週間で課題ヒアリングを15件。売り込みはしない', '顧客の「今の代替手段」とその不満を言葉にする'] },
+  { code: 'Phase 02 — PSF', name: '解決策の検証フェーズ', headline: '価値を「顧客の言葉」に翻訳するフェーズです。', body: '課題は見えています。次は、プロダクトがその課題を解いていると顧客に感じてもらえるかを検証する段階です。', actions: ['ヒアリングでの顧客の発言から、価値提案を書き直す', 'デモの後に必ず「次のステップ」を提示し、移行率を測る', '失注理由を記録し、週1回振り返る'] },
+  { code: 'Phase 03 — PMF', name: '再現性の検証フェーズ', headline: '勝ちパターンを「型」にするフェーズです。', body: '受注は出始めています。属人的な勝ち方を、再現できる商談プロセスに落とし込む段階です。', actions: ['受注顧客の共通点から勝ちパターンを抜き出す', '初回〜クロージングの商談プロセスと移行条件を決める', '継続率と解約理由を追い、ターゲットを絞り込む'] },
+  { code: 'Phase 04 — Scale', name: '仕組み化フェーズ', headline: 'あなた以外でも売れる「仕組み」をつくるフェーズです。', body: '型はできています。次は、採用・育成・KPI管理で、組織として売れる状態をつくる段階です。', actions: ['商談プロセスをプレイブックとして文書化する', 'パイプラインのKPIを見える化し、ボトルネックを特定する', '2人目の営業が立ち上がるオンボーディングを設計する'] }
+];
+const answers = {};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+$('qlist').innerHTML = Q.map((q, qi) => `
+<div class="qcard" style="background:#161616;border:1px solid #262626;padding:28px 32px;display:flex;flex-direction:column;gap:18px">
+  <div style="display:flex;align-items:flex-start;gap:20px">
+    <div class="d" style="flex:0 0 auto;font-size:40px;color:#FFE600;line-height:1">${String(qi + 1).padStart(2, '0')}</div>
+    <div style="flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:6px">
+      <div class="m" style="font-size:11px;color:#8C8C8C">${esc(q.tag)}</div>
+      <div style="font-size:18px;font-weight:700;line-height:1.65">${esc(q.text)}</div>
+    </div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px" role="group" aria-label="Q${qi + 1}">
+    ${q.options.map((o, oi) => `<button type="button" class="opt" data-q="${qi}" data-o="${oi}" aria-pressed="false">${esc(o)}</button>`).join('')}
+  </div>
+</div>`).join('');
+
+$('qlist').addEventListener('click', e => {
+  const b = e.target.closest('.opt'); if (!b) return;
+  const qi = +b.dataset.q, oi = +b.dataset.o;
+  answers[qi] = oi;
+  document.querySelectorAll(`.opt[data-q="${qi}"]`).forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.o === oi)));
+  update();
+});
+$('retry').addEventListener('click', () => {
+  Object.keys(answers).forEach(k => delete answers[k]);
+  document.querySelectorAll('.opt').forEach(x => x.setAttribute('aria-pressed', 'false'));
+  update();
+  $('diagnosis').scrollIntoView();
+});
+
+function update() {
+  const n = Object.keys(answers).length;
+  $('count').textContent = n;
+  $('bar').style.width = Math.round(n / Q.length * 100) + '%';
+  $('remainN').textContent = Q.length - n;
+  const done = n === Q.length;
+  $('remain').hidden = done;
+  const wasHidden = $('result').hidden;
+  $('result').hidden = !done;
+  if (!done) return;
+  const sums = [0, 0, 0, 0], maxes = [0, 0, 0, 0];
+  Q.forEach((q, i) => { maxes[q.g] += 2; sums[q.g] += answers[i]; });
+  let stage = 3;
+  for (let i = 0; i < 4; i++) { if (sums[i] / maxes[i] < 0.67) { stage = i; break; } }
+  const r = R[stage];
+  $('rCode').textContent = r.code; $('rName').textContent = r.name;
+  $('rHead').textContent = r.headline; $('rBody').textContent = r.body;
+  $('rGroups').innerHTML = ['CPF', 'PSF', 'PMF', 'Scale'].map((l, i) => {
+    const p = Math.round(sums[i] / maxes[i] * 100);
+    return `<div style="display:flex;align-items:center;gap:14px"><div class="m" style="font-size:12px;font-weight:700;min-width:64px">${l}</div><div style="flex:1;height:4px;background:rgba(10,10,10,.15)"><div style="height:100%;background:#0A0A0A;width:${p}%"></div></div><div class="m" style="font-size:12px;font-weight:700;min-width:48px;text-align:right">${p}%</div></div>`;
+  }).join('');
+  $('rActions').innerHTML = r.actions.map((t, i) => `<div style="display:flex;gap:18px;align-items:baseline;padding:14px 0;border-top:1px solid #262626;font-size:16px;line-height:1.7"><span class="d" style="font-size:28px;color:#FFE600">0${i + 1}</span><span>${esc(t)}</span></div>`).join('');
+  if (wasHidden) $('result').scrollIntoView({ block: 'start' });
+}
+</script>
+</body>
+</html>
