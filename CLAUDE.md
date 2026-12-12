@@ -54,12 +54,8 @@ wrangler.jsonc  Cloudflare の設定（配信しない）
    を、運営者の出品ページのURLに置き換えます。`data-coconala` 属性の付いたリンク7か所が、この値に切り替わる仕組みです。
    - URLはまだ決まっていません。運営者に確認してください。
 2. **価格**：`[ココナラ価格]` が2か所あります（スポット相談 / 60min、12週間伴走 / 12weeks）。運営者に確認して置き換えます。
-3. **GitHub Pages で公開**：
-   - リポジトリは Public にします（無料プランの Pages の条件）。
-   - 公開元は `main` ブランチのルート（`/`）にします。
-   - 公開URLは `https://<user>.github.io/<repo>/` になります。
-4. **OGP画像を絶対URLにする**：公開URLが決まったら、`<meta property="og:image" content="ogp.png">` を
-   `content="https://<user>.github.io/<repo>/ogp.png"` に書き換えます。あわせて `og:url` のメタタグも追加します。
+3. ~~公開~~（済）：Cloudflare Workers で公開。本番URLは https://sales.y9104075.workers.dev/ 。`main` への push で自動デプロイされます。
+4. ~~OGP画像を絶対URLにする~~（済）：`og:image` と `og:url` は本番URLを指しています。独自ドメインに移したら書き換えてください。
 5. **公開後の確認**：「6. 確認チェックリスト」を参照してください。
 
 ## 5. 診断ロジックの仕様
